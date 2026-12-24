@@ -1,6 +1,18 @@
 # microECN
 
 <p align="center">
+  <a href="https://github.com/cumminsjames/microECN/actions/workflows/ci.yml">
+    <img
+      src="https://img.shields.io/github/actions/workflow/status/cumminsjames/microECN/ci.yml?branch=main&style=flat-square&label=tests"
+      alt="Tests status"
+    />
+  </a>
+  <a href="https://github.com/cumminsjames/microECN/releases/latest">
+    <img
+      src="https://img.shields.io/github/v/release/cumminsjames/microECN?style=flat-square"
+      alt="Latest release"
+    />
+  </a>
   <img
     src="https://img.shields.io/badge/Rust-stable-orange?style=flat-square&logo=rust"
     alt="Rust"
