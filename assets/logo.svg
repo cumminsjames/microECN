@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="microECN logo">
+  <rect width="100" height="100" rx="20" fill="#c2410c"/>
+  <rect x="13.10" y="14" width="13" height="73" fill="#fff"/>
+  <rect x="27.40" y="43" width="8" height="25" fill="#fff"/>
+  <rect x="36.70" y="51" width="6" height="17" fill="#fff"/>
+  <rect x="44.00" y="56" width="5" height="12" fill="#1c1614"/>
+  <rect x="50.30" y="51" width="6" height="17" fill="#ffd9b8"/>
+  <rect x="57.60" y="43" width="8" height="25" fill="#ffd9b8"/>
+  <path d="M66.90 14H79.90V57H86.90V68H66.90Z" fill="#ffd9b8"/>
+</svg>

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="microECN logo" width="25%">
+</p>
+
 # microECN
 
 <p align="center">
